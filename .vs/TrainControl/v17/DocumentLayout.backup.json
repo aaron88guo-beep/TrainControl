@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aaron\\source\\repos\\TrainControl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\TrainControlApp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|solutionrelative:TrainControlApp\\TrainControlApp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF01127E-6AC7-3248-3A05-8F10DF0B12B1}|TrainControlTest\\TrainControlTest.vcxproj|C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlTest\\TrainControlTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BF01127E-6AC7-3248-3A05-8F10DF0B12B1}|TrainControlTest\\TrainControlTest.vcxproj|solutionrelative:TrainControlTest\\TrainControlTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\Schedule.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|solutionrelative:TrainControlApp\\Schedule.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\StaffUI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|solutionrelative:TrainControlApp\\StaffUI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aaron\\source\\repos\\TrainControl\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\PassengerUI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|solutionrelative:TrainControlApp\\PassengerUI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\Train.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|solutionrelative:TrainControlApp\\Train.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\Train.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5A4EF2B9-57F2-43F6-9489-DD4C37634BF9}|TrainControlApp\\TrainControlApp.vcxproj|solutionrelative:TrainControlApp\\Train.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Schedule.h",
+              "DocumentMoniker": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\Schedule.h",
+              "RelativeDocumentMoniker": "TrainControlApp\\Schedule.h",
+              "ToolTip": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\Schedule.h",
+              "RelativeToolTip": "TrainControlApp\\Schedule.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-24T01:41:46.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StaffUI.h",
+              "DocumentMoniker": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\StaffUI.h",
+              "RelativeDocumentMoniker": "TrainControlApp\\StaffUI.h",
+              "ToolTip": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\StaffUI.h",
+              "RelativeToolTip": "TrainControlApp\\StaffUI.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-24T01:41:04.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PassengerUI.h",
+              "DocumentMoniker": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\PassengerUI.h",
+              "RelativeDocumentMoniker": "TrainControlApp\\PassengerUI.h",
+              "ToolTip": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\PassengerUI.h",
+              "RelativeToolTip": "TrainControlApp\\PassengerUI.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-24T01:40:10.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Train.h",
+              "DocumentMoniker": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\Train.h",
+              "RelativeDocumentMoniker": "TrainControlApp\\Train.h",
+              "ToolTip": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\Train.h",
+              "RelativeToolTip": "TrainControlApp\\Train.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-24T01:39:40.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Train.cpp",
+              "DocumentMoniker": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\Train.cpp",
+              "RelativeDocumentMoniker": "TrainControlApp\\Train.cpp",
+              "ToolTip": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\Train.cpp",
+              "RelativeToolTip": "TrainControlApp\\Train.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-24T01:39:04.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainControlTest.cpp",
+              "DocumentMoniker": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlTest\\TrainControlTest.cpp",
+              "RelativeDocumentMoniker": "TrainControlTest\\TrainControlTest.cpp",
+              "ToolTip": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlTest\\TrainControlTest.cpp",
+              "RelativeToolTip": "TrainControlTest\\TrainControlTest.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-24T01:30:43.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainControlApp.cpp",
+              "DocumentMoniker": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\TrainControlApp.cpp",
+              "RelativeDocumentMoniker": "TrainControlApp\\TrainControlApp.cpp",
+              "ToolTip": "C:\\Users\\aaron\\source\\repos\\TrainControl\\TrainControlApp\\TrainControlApp.cpp",
+              "RelativeToolTip": "TrainControlApp\\TrainControlApp.cpp",
+              "ViewState": "AgIAABAAAAAAAAAAAAArwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-24T01:27:23.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aaron\\source\\repos\\TrainControl\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\aaron\\source\\repos\\TrainControl\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAADtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-24T01:26:31.296Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
